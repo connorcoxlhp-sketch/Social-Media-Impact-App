@@ -1,0 +1,8 @@
+
+streamlit
+pandas==2.2.3
+numpy==1.26.4
+pyarrow==17.0.0
+matplotlib
+seaborn
+scikit-learn
